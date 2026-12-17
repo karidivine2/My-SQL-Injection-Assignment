@@ -1,0 +1,6 @@
+{
+  "name": "SQLi Security Lab",
+  "description": "An interactive web application demonstrating SQL injection vulnerabilities and parameterized query defenses across a login portal and searchable user directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
